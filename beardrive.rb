@@ -5,21 +5,21 @@
 class Beardrive < Formula
   desc "BearDrive: a synced file system for AI agents — mount, sync, and track folders"
   homepage "https://github.com/runbear-io/beardrive"
-  version "0.20.0"
+  version "0.20.1"
   license "AGPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/runbear-io/beardrive/releases/download/v0.20.0/beardrive_0.20.0_darwin_amd64.tar.gz"
-      sha256 "b42fb4f48d6215e6db0cb6654063a03b95f18ef9ea79909a1f307efc4ea5b172"
+      url "https://github.com/runbear-io/beardrive/releases/download/v0.20.1/beardrive_0.20.1_darwin_amd64.tar.gz"
+      sha256 "146750f1ee1e40308b0cb2e32c12634ae6e04c54beea529b9dcc29c72a41dfaf"
 
       define_method(:install) do
         bin.install "bdrive"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/runbear-io/beardrive/releases/download/v0.20.0/beardrive_0.20.0_darwin_arm64.tar.gz"
-      sha256 "2ed218b1956e1aed7bd2d7f7813a3598ad5e09fb9fd6d6196b368fcdefb32b73"
+      url "https://github.com/runbear-io/beardrive/releases/download/v0.20.1/beardrive_0.20.1_darwin_arm64.tar.gz"
+      sha256 "482bf65b9a038d8f7dcb4c7c459243ec635b0bcdeb26c5ac8b6cc4ac8d7e9d12"
 
       define_method(:install) do
         bin.install "bdrive"
@@ -29,15 +29,15 @@ class Beardrive < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/runbear-io/beardrive/releases/download/v0.20.0/beardrive_0.20.0_linux_amd64.tar.gz"
-      sha256 "e8ad6d8dec6bac67f8d293a97c7412a6ea0f9085414fd76d5767bc0104c107e6"
+      url "https://github.com/runbear-io/beardrive/releases/download/v0.20.1/beardrive_0.20.1_linux_amd64.tar.gz"
+      sha256 "deb0dfb883bf077244587c834f0a86ca12b590c4e58417bee609aebe394820ec"
       define_method(:install) do
         bin.install "bdrive"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/runbear-io/beardrive/releases/download/v0.20.0/beardrive_0.20.0_linux_arm64.tar.gz"
-      sha256 "cd962e8a49f325e19be127446b48bea76aa3ece03460b4f9e29e1b45d12a3902"
+      url "https://github.com/runbear-io/beardrive/releases/download/v0.20.1/beardrive_0.20.1_linux_arm64.tar.gz"
+      sha256 "ea3cb486d8e92e066475853c86c6d378b61329242abe5d53ddc31d32cef5adc0"
       define_method(:install) do
         bin.install "bdrive"
       end
